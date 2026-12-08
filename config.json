@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "docker/setup-qemu-action",
+    "synced_tag": "v4.4.0",
+    "synced_commit": "99012661954931238ded8c8b007157a8430204e1",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.15.0",
+    "node_version": "24",
+    "script": "build"
+  }
+}
